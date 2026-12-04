@@ -8,7 +8,7 @@ export default function Certificate() {
         <Section
             id="certificate"
             title="Certificates"
-            description="Training, camps, and courses I have completed. Select one to view it in full."
+            description="Training, camps, courses, and hobbies I have completed. Select one to view it in full."
         >
             <ul className="grid grid-cols-2 gap-x-4 gap-y-8 md:grid-cols-4">
                 {certificate.map((cert) => (

@@ -33,7 +33,7 @@ export default function Hero() {
                     </p>
 
                     <p
-                        className="rise mt-4 max-w-[34rem] text-base leading-relaxed text-fg-muted md:text-[17px]"
+                        className="rise mt-4 max-w-136 text-base leading-relaxed text-fg-muted md:text-[17px]"
                         style={{ '--i': 3 } as React.CSSProperties}
                     >
                         {profile.intro}
