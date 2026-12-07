@@ -278,9 +278,9 @@ export const profile = {
     intro:
         'I create beautiful, functional, and user-friendly web applications using modern technologies like React, Next.js, and TypeScript.',
     email: 'galihwicaksananame@gmail.com',
-    phone: '+62 897 096 0675',
-    phoneHref: 'tel:+6289709606750',
-    location: 'Mojokerto, Jawa Timur',
+    // phone: '+62 897 096 0675',
+    // phoneHref: 'tel:+6289709606750',
+    // location: 'Mojokerto, Jawa Timur',
     socials: [
         { label: 'GitHub', href: 'https://github.com/nexusart-dev' },
         { label: 'LinkedIn', href: 'https://www.linkedin.com/in/galih-wicaksana/' },

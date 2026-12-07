@@ -17,8 +17,8 @@ const fieldClass =
 
 const contactRows = [
     { icon: Mail, label: profile.email, href: `mailto:${profile.email}` },
-    { icon: Phone, label: profile.phone, href: profile.phoneHref },
-    { icon: MapPin, label: profile.location, href: undefined },
+    // { icon: Phone, label: profile.phone, href: profile.phoneHref },
+    // { icon: MapPin, label: profile.location, href: undefined },
 ]
 
 export default function Contact() {
