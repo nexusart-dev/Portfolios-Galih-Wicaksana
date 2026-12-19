@@ -51,22 +51,22 @@ export const experiences: Experience[] = [
 export const certificate: Certificate[] = [
     {
         id: 1,
-        title: 'Sertifikat UT School (United Tractors)',
-        date: '2 Mei - 3 Desember 2024',
+        title: 'Pendidikan dan Pelatihan UT School',
+        date: '2 May - 3 December 2024',
         image: '/certificates/utschools.jpg',
         description: 'Certificate',
     },
     {
         id: 2,
-        title: 'Sertifikat Uji Pelatihan ASTRAtech',
-        date: '6 Mei - 12 Juli 2024',
+        title: 'Uji Pelatihan ASTRAtech',
+        date: '6 May - 12 July 2024',
         image: '/certificates/astratechs.jpg',
         description: 'Certificate',
     },
     {
         id: 3,
         title: 'Transkip Nilai Uji Pelatihan ASTRAtech',
-        date: '6 Mei - 12 Juli 2024',
+        date: '6 May - 12 July 2024',
         image: '/certificates/nilaiastratech.jpg',
         description: 'Certificate',
     },
@@ -80,7 +80,7 @@ export const certificate: Certificate[] = [
     {
         id: 5,
         title: 'Indonesian Leadership Camp',
-        date: 'Mei 2022',
+        date: 'May 2022',
         image: '/certificates/ilcamp.jpg',
         description: 'Certificate',
     },
