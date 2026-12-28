@@ -167,7 +167,7 @@ export const certificate: Certificate[] = [
     },
     {
         id: 17,
-        title: 'Geely jakarta Vertical Run 2026',
+        title: 'Geely Jakarta Vertical Run 2026',
         date: '14 November 2026',
         image: '/certificates/gjvr.jpg',
         description: 'Certificate',
@@ -175,7 +175,7 @@ export const certificate: Certificate[] = [
     },
     {
         id: 18,
-        title: 'Astra half Marathon 2026 | 10K',
+        title: 'Astra Half Marathon 2026 | 10K',
         date: '29 November 2026',
         image: '/certificates/astrahm.jpg',
         description: 'Certificate',
