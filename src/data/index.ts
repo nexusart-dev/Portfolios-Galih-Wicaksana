@@ -139,6 +139,7 @@ export const certificate: Certificate[] = [
         date: '07 March 2026',
         image: '/certificates/sahurun.jpg',
         description: 'Certificate',
+        type: 'run',
     },
     {
         id: 14,
@@ -146,6 +147,7 @@ export const certificate: Certificate[] = [
         date: '28 June 2026',
         image: '/certificates/kgtr.jpg',
         description: 'Certificate',
+        type: 'run',
     },
     {
         id: 15,
@@ -153,6 +155,7 @@ export const certificate: Certificate[] = [
         date: '12 July 2026',
         image: '/certificates/visionrun.jpg',
         description: 'Certificate',
+        type: 'run',
     },
     {
         id: 16,
@@ -160,6 +163,7 @@ export const certificate: Certificate[] = [
         date: '31 October 2026',
         image: '/certificates/astrahlc.jpg',
         description: 'Certificate',
+        type: 'run',
     },
     {
         id: 17,
@@ -167,6 +171,7 @@ export const certificate: Certificate[] = [
         date: '14 November 2026',
         image: '/certificates/gjvr.jpg',
         description: 'Certificate',
+        type: 'run',
     },
     {
         id: 18,
@@ -174,6 +179,7 @@ export const certificate: Certificate[] = [
         date: '29 November 2026',
         image: '/certificates/astrahm.jpg',
         description: 'Certificate',
+        type: 'run',
     },
 ]
 

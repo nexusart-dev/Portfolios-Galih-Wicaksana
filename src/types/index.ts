@@ -22,6 +22,7 @@ export interface Certificate {
     date: string
     image: string
     description: string
+    type?: 'certificate' | 'run'
 }
 
 export interface Skill {
