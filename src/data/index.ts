@@ -16,7 +16,7 @@ export const experiences: Experience[] = [
         year: "2021",
         role: "Scout Extracurricular Teacher",
         company: "SDN Gembongan | SDN Tanjungan | SDN Batankrajan | SMPN 1 Gedeg",
-        duration: "Juni 2021 - Maret 2024",
+        duration: "June 2021 - March 2024",
     },
     {
         id: 2,
