@@ -128,7 +128,7 @@ export const certificate: Certificate[] = [
     },
     {
         id: 12,
-        title: 'SAP - Customer Data Platform Essentials',
+        title: 'Customer Data Platform Essentials (SAP)',
         date: '19 February 2026',
         image: '/certificates/sap.jpg',
         description: 'Certificate',
@@ -180,6 +180,13 @@ export const certificate: Certificate[] = [
         image: '/certificates/astrahm.jpg',
         description: 'Certificate',
         type: 'run',
+    },
+    {
+        id: 19,
+        title: 'Spec-Driven Development with Kiro (Dicoding)',
+        date: '29 December 2026',
+        image: '/certificates/specdriven.jpg',
+        description: 'Certificate',
     },
 ]
 
