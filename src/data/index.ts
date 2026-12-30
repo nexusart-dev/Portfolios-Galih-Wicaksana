@@ -188,6 +188,13 @@ export const certificate: Certificate[] = [
         image: '/certificates/specdriven.jpg',
         description: 'Certificate',
     },
+    {
+        id: 20,
+        title: 'Learning Cloud Fundamentals & Gen AI on AWS (Dicoding)',
+        date: '30 December 2026',
+        image: '/certificates/cloudaiaws.jpg',
+        description: 'Certificate',
+    },
 ]
 
 export const projects: Project[] = [
