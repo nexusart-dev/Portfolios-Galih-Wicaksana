@@ -128,13 +128,20 @@ export const certificate: Certificate[] = [
     },
     {
         id: 12,
+        title: 'Financial Literacy (Dicoding)',
+        date: '05 December 202',
+        image: '/certificates/financeliteracy.jpg',
+        description: 'Certificate',
+    },
+    {
+        id: 13,
         title: 'Customer Data Platform Essentials (SAP)',
         date: '19 February 2026',
         image: '/certificates/sap.jpg',
         description: 'Certificate',
     },
     {
-        id: 13,
+        id: 14,
         title: 'SAHURUN 2026 | 10K',
         date: '07 March 2026',
         image: '/certificates/sahurun.jpg',
@@ -142,7 +149,7 @@ export const certificate: Certificate[] = [
         type: 'run',
     },
     {
-        id: 14,
+        id: 15,
         title: 'Kebumen Geopark Trail Run 2026 | 17K',
         date: '28 June 2026',
         image: '/certificates/kgtr.jpg',
@@ -150,7 +157,7 @@ export const certificate: Certificate[] = [
         type: 'run',
     },
     {
-        id: 15,
+        id: 16,
         title: 'Vision Run 2026 | 5K',
         date: '12 July 2026',
         image: '/certificates/visionrun.jpg',
@@ -158,7 +165,7 @@ export const certificate: Certificate[] = [
         type: 'run',
     },
     {
-        id: 16,
+        id: 17,
         title: 'Astra Healthy Life Challenge 2026',
         date: '31 October 2026',
         image: '/certificates/astrahlc.jpg',
@@ -166,7 +173,7 @@ export const certificate: Certificate[] = [
         type: 'run',
     },
     {
-        id: 17,
+        id: 18,
         title: 'Geely Jakarta Vertical Run 2026',
         date: '14 November 2026',
         image: '/certificates/gjvr.jpg',
@@ -174,7 +181,7 @@ export const certificate: Certificate[] = [
         type: 'run',
     },
     {
-        id: 18,
+        id: 19,
         title: 'Astra Half Marathon 2026 | 10K',
         date: '29 November 2026',
         image: '/certificates/astrahm.jpg',
@@ -182,14 +189,14 @@ export const certificate: Certificate[] = [
         type: 'run',
     },
     {
-        id: 19,
+        id: 20,
         title: 'Spec-Driven Development with Kiro (Dicoding)',
         date: '29 December 2026',
         image: '/certificates/specdriven.jpg',
         description: 'Certificate',
     },
     {
-        id: 20,
+        id: 21,
         title: 'Learning Cloud Fundamentals & Gen AI on AWS (Dicoding)',
         date: '30 December 2026',
         image: '/certificates/cloudaiaws.jpg',
